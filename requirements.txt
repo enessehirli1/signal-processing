@@ -1,0 +1,25 @@
+# Core
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+tqdm
+joblib
+psutil
+
+# Machine learning
+scikit-learn
+xgboost
+imbalanced-learn
+torch
+
+# Human Activity Recognition
+pyserial
+PyQt5
+
+# Voice commands
+librosa
+soundfile
+sounddevice
+openpyxl

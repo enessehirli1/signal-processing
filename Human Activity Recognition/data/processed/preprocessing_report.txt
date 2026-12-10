@@ -1,0 +1,52 @@
+
+HAR PROJESİ - VERİ ÖNİŞLEME RAPORU
+================================================================================
+
+1. PREPROCESSING PARAMETRELERİ
+   - Window Size: 50 samples
+   - Overlap: 50%
+   - Step Size: 25 samples
+   - Normalization: StandardScaler (mean=0, std=1)
+
+2. OLUŞTURULAN VERİ
+   Traditional ML (Feature Extraction):
+   - Train:        8,587 samples (70.0%)
+   - Validation:   1,840 samples (15.0%)
+   - Test:         1,841 samples (15.0%)
+   - Features:   54 (9 features per sensor × 6 sensors)
+
+   Deep Learning (Sequences):
+   - Train:        8,587 sequences (shape: (8587, 50, 6))
+   - Validation:   1,840 sequences (shape: (1840, 50, 6))
+   - Test:         1,841 sequences (shape: (1841, 50, 6))
+
+3. FEATURE EXTRACTION
+   Her window için 9 feature × 6 sensör = 54 feature:
+   - mean, std, min, max, median
+   - range, q25, q75, iqr
+
+4. KAYDEDİLEN DOSYALAR
+   Traditional ML:
+   ✓ X_train.npy, y_train.npy
+   ✓ X_val.npy, y_val.npy
+   ✓ X_test.npy, y_test.npy
+   ✓ train.csv, val.csv, test.csv
+
+   Deep Learning:
+   ✓ X_seq_train.npy, y_seq_train.npy
+   ✓ X_seq_val.npy, y_seq_val.npy
+   ✓ X_seq_test.npy, y_seq_test.npy
+
+   Models & Metadata:
+   ✓ scaler.pkl (StandardScaler)
+   ✓ label_encoder.pkl (LabelEncoder)
+   ✓ feature_names.json
+   ✓ metadata.json
+
+5. SONRAKI ADIM: AŞAMA 3 - TRADITIONAL ML MODELLERİ
+   - Random Forest
+   - XGBoost
+   - AdaBoost
+
+================================================================================
+Tarih: 2025-12-27 18:12:17

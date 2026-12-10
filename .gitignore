@@ -1,0 +1,21 @@
+# Data files
+*.json
+*.csv
+*.xlsx
+
+# Model / serialized files
+*.joblib
+*.pkl
+*.pth
+*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Reports (contain personal info)
+*.pdf
